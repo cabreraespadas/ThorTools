@@ -10,7 +10,6 @@
 - Bloquea los anuncios de **Google Chrome** en tu Thor.
 - Es inteligente: la protección **se enciende sola cuando abres Chrome y se apaga cuando sales**, para no gastar batería en tus juegos.
 - Lista de bloqueo actualizable (más de 400,000 dominios) y dominios trampa personalizados.
-- Registro de batalla con tus anuncios bloqueados y **logros** por desbloquear.
 
 ### 🎮 Ahorrador de espacio
 - Tu biblioteca por consolas (Switch, GBA, 3DS, PS2, PSP y más) con **carátulas automáticas** (Libretro, SteamGridDB, TheGamesDB o tu carpeta local).
